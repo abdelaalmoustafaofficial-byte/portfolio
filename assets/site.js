@@ -4,25 +4,25 @@
   var REELS = [
     {
       slot: "reel-1",
-      title: "Restaurant reel",
+      title: "PIER 88",
       desc: "Food and drink footage cut for a vertical feed: pacing, on-screen captions and sound.",
       len: "0:17"
     },
     {
       slot: "reel-2",
-      title: "Bar & dining reel",
+      title: "THE SMOKERY",
       desc: "Ambience cut built on rhythm and colour, with Arabic on-screen text.",
       len: "0:17"
     },
     {
       slot: "reel-3",
-      title: "Skincare reel",
+      title: "SOSKIN",
       desc: "Product close-ups with Arabic captions and a clean brand look.",
       len: "0:13"
     },
     {
       slot: "reel-4",
-      title: "Beauty reel",
+      title: "AMORA",
       desc: "Product reveal with timed subtitles and a clean grade.",
       len: "0:14"
     },
