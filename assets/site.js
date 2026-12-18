@@ -3,6 +3,25 @@
 (function () {
   var REELS = [
     {
+      slot: "soskin",
+      title: "SOSKIN",
+      desc: "Product reel: close-ups, Arabic captions and a clean brand look.",
+      len: "0:11"
+    },
+    {
+      slot: "amora",
+      title: "AMORA",
+      desc: "Product reveal with timed subtitles and a clean grade.",
+      len: "0:10"
+    },
+    {
+      slot: "amo-sample",
+      title: "Brand sample \u00b7 AMO Studio",
+      desc: "A 20-second brand sample: pacing, on-screen text and sound.",
+      len: "0:20",
+      rawTitle: true
+    },
+    {
       slot: "reel-5",
       title: "Real estate reel",
       desc: "Listing promo with Arabic typography, motion titles and a consistent frame.",
@@ -19,13 +38,6 @@
       title: "Real estate promo",
       desc: "Selected projects cut for a vertical feed, with Arabic on-screen text.",
       len: "0:16"
-    },
-    {
-      slot: "amo-sample",
-      title: "Brand sample \u00b7 AMO Studio",
-      desc: "A 20-second brand sample: pacing, on-screen text and sound.",
-      len: "0:20",
-      rawTitle: true
     }
   ];
 
