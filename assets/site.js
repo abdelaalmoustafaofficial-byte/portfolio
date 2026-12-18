@@ -78,12 +78,8 @@
     var cap = document.createElement("p");
     cap.className = "cap";
     var name = document.createElement("b");
-    name.textContent = reel.title;
-    var dot = document.createElement("span");
-    dot.className = "dot";
-    dot.textContent = "\u00b7";
+    name.textContent = "Spec edit \u00b7 " + reel.title;
     cap.appendChild(name);
-    cap.appendChild(dot);
     cap.appendChild(document.createTextNode(reel.len));
 
     li.appendChild(btn);

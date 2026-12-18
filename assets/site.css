@@ -87,7 +87,8 @@ h1{
 /* sections */
 .section{padding:clamp(1.9rem,4.5vh,3rem) 0}
 .section-alt{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}
+.disclaimer{margin:0 0 18px;max-width:62ch;font-size:.78rem;line-height:1.5;color:#7C838D}
 h2{
   margin:0 0 18px;
   font-size:clamp(1.35rem,5vw,1.9rem);
@@ -138,7 +139,7 @@ h2{
 }
 .play svg{width:15px;height:15px;margin-left:2px;fill:#fff}
 .cap{margin:8px 0 0;font-size:.78rem;line-height:1.35;color:var(--muted)}
-.cap b{color:var(--text);font-weight:600;font-size:.84rem}
+.cap b{display:block;color:var(--text);font-weight:600;font-size:.84rem}
 .cap .dot{padding:0 3px;color:#5A6068}
 
 /* services */
