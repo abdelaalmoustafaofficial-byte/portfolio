@@ -3,6 +3,18 @@
 (function () {
   var REELS = [
     {
+      slot: "pier88",
+      title: "PIER 88",
+      desc: "Food and drink footage cut for a vertical feed: pacing, on-screen captions and sound.",
+      len: "0:11"
+    },
+    {
+      slot: "smokery",
+      title: "THE SMOKERY",
+      desc: "Ambience cut built on rhythm and colour, with Arabic on-screen text.",
+      len: "0:11"
+    },
+    {
       slot: "soskin",
       title: "SOSKIN",
       desc: "Product reel: close-ups, Arabic captions and a clean brand look.",
@@ -31,12 +43,6 @@
       slot: "reel-6",
       title: "Property showcase",
       desc: "Project roundup with titles, transitions and a consistent brand frame.",
-      len: "0:16"
-    },
-    {
-      slot: "alkayan",
-      title: "Real estate promo",
-      desc: "Selected projects cut for a vertical feed, with Arabic on-screen text.",
       len: "0:16"
     }
   ];
