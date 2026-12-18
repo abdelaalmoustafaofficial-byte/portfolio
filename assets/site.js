@@ -3,30 +3,6 @@
 (function () {
   var REELS = [
     {
-      slot: "reel-1",
-      title: "PIER 88",
-      desc: "Food and drink footage cut for a vertical feed: pacing, on-screen captions and sound.",
-      len: "0:17"
-    },
-    {
-      slot: "reel-2",
-      title: "THE SMOKERY",
-      desc: "Ambience cut built on rhythm and colour, with Arabic on-screen text.",
-      len: "0:17"
-    },
-    {
-      slot: "reel-3",
-      title: "SOSKIN",
-      desc: "Product close-ups with Arabic captions and a clean brand look.",
-      len: "0:13"
-    },
-    {
-      slot: "reel-4",
-      title: "AMORA",
-      desc: "Product reveal with timed subtitles and a clean grade.",
-      len: "0:14"
-    },
-    {
       slot: "reel-5",
       title: "Real estate reel",
       desc: "Listing promo with Arabic typography, motion titles and a consistent frame.",
@@ -37,7 +13,11 @@
       title: "Property showcase",
       desc: "Project roundup with titles, transitions and a consistent brand frame.",
       len: "0:16"
-    }
+    },
+    { placeholder: true, title: "PIER 88" },
+    { placeholder: true, title: "THE SMOKERY" },
+    { placeholder: true, title: "SOSKIN" },
+    { placeholder: true, title: "AMORA" }
   ];
 
   var grid = document.getElementById("grid");
@@ -53,6 +33,22 @@
   REELS.forEach(function (reel) {
     var li = document.createElement("li");
     li.className = "card";
+
+    if (reel.placeholder) {
+      var ph = document.createElement("div");
+      ph.className = "thumb ph";
+      var phText = document.createElement("span");
+      phText.className = "ph-text";
+      phText.textContent = "New reel coming";
+      ph.appendChild(phText);
+      var phCap = document.createElement("p");
+      phCap.className = "cap";
+      phCap.innerHTML = "&nbsp;";
+      li.appendChild(ph);
+      li.appendChild(phCap);
+      grid.appendChild(li);
+      return;
+    }
 
     var btn = document.createElement("button");
     btn.className = "thumb";
@@ -88,8 +84,8 @@
   });
 
   var heroVisual = document.getElementById("heroVisual");
-  if (heroVisual && REELS.length) {
-    var featured = REELS[0];
+  if (heroVisual && REELS.some(function (r) { return !r.placeholder; })) {
+    var featured = REELS.filter(function (r) { return !r.placeholder; })[0];
     var hb = document.createElement("button");
     hb.className = "thumb";
     hb.type = "button";

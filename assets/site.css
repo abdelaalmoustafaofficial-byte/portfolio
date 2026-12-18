@@ -139,7 +139,9 @@ h2{
 }
 .play svg{width:15px;height:15px;margin-left:2px;fill:#fff}
 .cap{margin:8px 0 0;font-size:.78rem;line-height:1.35;color:var(--muted)}
-.cap b{display:block;color:var(--text);font-weight:600;font-size:.84rem}
+.thumb.ph{display:flex;align-items:center;justify-content:center;background:#0C0E12;border:1px dashed #2B3039;cursor:default}
+.ph-text{font-size:.76rem;letter-spacing:.02em;color:#666D77}
+.cap b{display:block;color:var(--text);font-weight:600;font-size:.8rem;overflow-wrap:anywhere}
 .cap .dot{padding:0 3px;color:#5A6068}
 
 /* services */
