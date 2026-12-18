@@ -89,6 +89,7 @@ h1{
 .section-alt{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}
 .disclaimer{margin:0 0 18px;max-width:62ch;font-size:.78rem;line-height:1.5;color:#7C838D}
+.more{margin:20px 0 0;font-size:.82rem;color:#7C838D}
 h2{
   margin:0 0 18px;
   font-size:clamp(1.35rem,5vw,1.9rem);

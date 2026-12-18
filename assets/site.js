@@ -14,10 +14,19 @@
       desc: "Project roundup with titles, transitions and a consistent brand frame.",
       len: "0:16"
     },
-    { placeholder: true, title: "PIER 88" },
-    { placeholder: true, title: "THE SMOKERY" },
-    { placeholder: true, title: "SOSKIN" },
-    { placeholder: true, title: "AMORA" }
+    {
+      slot: "alkayan",
+      title: "Real estate promo",
+      desc: "Selected projects cut for a vertical feed, with Arabic on-screen text.",
+      len: "0:16"
+    },
+    {
+      slot: "amo-sample",
+      title: "Brand sample \u00b7 AMO Studio",
+      desc: "A 20-second brand sample: pacing, on-screen text and sound.",
+      len: "0:20",
+      rawTitle: true
+    }
   ];
 
   var grid = document.getElementById("grid");
@@ -74,7 +83,7 @@
     var cap = document.createElement("p");
     cap.className = "cap";
     var name = document.createElement("b");
-    name.textContent = "Spec edit \u00b7 " + reel.title;
+    name.textContent = reel.rawTitle ? reel.title : "Spec edit \u00b7 " + reel.title;
     cap.appendChild(name);
     cap.appendChild(document.createTextNode(reel.len));
 
